@@ -1,6 +1,15 @@
-# SaveTheBees
-Use Arduino Ide for this because this is used with Arduino Uno and Arduino Ide is the only code website we tested.
-We will be suing any company to use this code without showing where they got the code whenever they use it. It has to be in bold on every product, ad and anything else. With the only exception being if we give you permission. (We will give it to almost every company.)
-This code is only to be used for reasonably priced 10 dollars to 20 dollars and has to be used to help the environment.
-This will be only sold by companies who get permission and tell the reason why they need it. 
-The prices will be set to a border for how much money it costs at 30 and we will get to reduce it.
+#SaveTheBees
+
+> [!WARNING]
+> **Disclaimer & Terms of Use**
+> 
+> - **Attribution Required:** Any company using this code must credit the original source **in bold** on every product, advertisement, and related material. Legal action will be taken against unauthorized use without proper attribution, unless explicit written permission is granted (which we provide to nearly all applicants).
+> - **Environmental Purpose:** This code may only be used for projects and products designed to help the environment.
+> - **Commercial Approval & Pricing Limits:** Companies must obtain permission and state their intended use before selling products built with this code. Retail prices are intended to remain affordable ($10–$20), with a strict maximum price cap of $30 (subject to reduction at our discretion).
+
+---
+
+##Setup Instructions
+
+1. **Upload the Code:** Open your preferred IDE (such as the Arduino IDE), paste in the project code, and upload it to your Arduino board.
+2. **Build the Circuit:** Refer to the wiring diagram provided in this repository and assemble the circuit accordingly.
