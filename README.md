@@ -1,4 +1,4 @@
-#SaveTheBees
+# SaveTheBees
 
 > [!WARNING]
 > **Disclaimer & Terms of Use**
@@ -9,7 +9,7 @@
 
 ---
 
-##Setup Instructions
+## Setup Instructions
 
 1. **Upload the Code:** Open your preferred IDE (such as the Arduino IDE), paste in the project code, and upload it to your Arduino board.
 2. **Build the Circuit:** Refer to the wiring diagram provided in this repository and assemble the circuit accordingly.
